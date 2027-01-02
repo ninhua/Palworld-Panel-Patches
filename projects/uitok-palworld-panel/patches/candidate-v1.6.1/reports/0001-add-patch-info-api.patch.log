@@ -1,0 +1,7 @@
+$ /home/runner/work/Palworld-Panel-Patches/Palworld-Panel-Patches/projects/uitok-palworld-panel/automation/apply-source-patch.sh /home/runner/work/Palworld-Panel-Patches/Palworld-Panel-Patches/.work/output/work/migration-active /home/runner/work/Palworld-Panel-Patches/Palworld-Panel-Patches/.work/source-track/source/0001-add-patch-info-api.patch
+error: patch failed: backend/internal/api/routes.go:13
+error: backend/internal/api/routes.go: patch does not apply
+error: patch failed: docs/openapi.yaml:235
+error: docs/openapi.yaml: patch does not apply
+错误：补丁无法直接应用，且未匹配任何已登记的精确重定位规则。
+[exit=1]
